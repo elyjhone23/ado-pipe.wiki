@@ -68,10 +68,8 @@ parameters:
   type: string
   default: "SELECT 1;"
 
-# ⚠️ password should NOT be a parameter
 variables:
-- name: dbPassword
-  value: $(dbPassword)   # define as secret in UI
+- group: db-secrets
 
 pool:
   vmImage: ubuntu-latest
